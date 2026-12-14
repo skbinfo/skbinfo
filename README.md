@@ -12,6 +12,7 @@ Developing computational pipelines, databases, and web resources for plant genom
 ## Tools & Databases
 
 * **[PULP](https://db.nipgr.ac.in/PULP)** — Phytochemical Uncertanity Lookup Portal
+* **[PtRFXplorer](http://223.31.159.15/ptrf_xplorer/index.php)** — Plant Derived-tRF Models
 * **[PFGPred](http://www.nipgr.ac.in/PFGPred)** — Fusion gene prediction in plants
 * **[PlantXBot](http://www.nipgr.ac.in/PlantXBot)** — Plant genomics chatbot
 * **[AquaaG](http://www.nipgr.ac.in/AquaaG)** — Genome quality assessment & annotation pipeline
